@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install and test every formula
+        run: |
+          brew tap-new --no-git local/tap
+          cp Formula/*.rb "$(brew --repository local/tap)/Formula/"
+          for f in Formula/*.rb; do
+            name=$(basename "$f" .rb)
+            brew install "local/tap/$name"
+            brew test "local/tap/$name"
+          done
