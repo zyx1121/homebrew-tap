@@ -7,6 +7,8 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/zyx1121/homebrew-tap/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/zyx1121/homebrew-tap/actions)
 [![License](https://img.shields.io/github/license/zyx1121/homebrew-tap?style=flat-square)](LICENSE)
 
+[**English**](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
+
 </div>
 
 ```console
